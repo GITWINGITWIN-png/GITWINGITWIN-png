@@ -4,8 +4,6 @@ Third-year computer engineering student and teaching assistant at Kasetsart Univ
 
 I'm looking for an internship from 1 April to 28 May 2027.
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=GITWINGITWIN-png)](https://github.com/GITWINGITWIN-png/github-readme-stats)
-
 ## Software and AI
 
 - [Scheduling assistant](https://github.com/GITWINGITWIN-png/scheduling-assistant): plans the week in Google Calendar, groups mail by sender and keeps track of projects. FastAPI, React, SQLite and an LLM agent with tools.
@@ -15,7 +13,7 @@ I'm looking for an internship from 1 April to 28 May 2027.
 
 ## Data
 
-- [ElderCare data warehouse](https://github.com/GITWINGITWIN-png/Data-mining-project): a team of 3 built the ETL, the warehouse and the dashboards on US healthcare open data.
+- [ElderCare data warehouse](https://github.com/GITWINGITWIN-png/ElderCare-DW): a team of 3 built the ETL, the warehouse and the dashboards on US healthcare open data.
 - [Wash-trading detection on Polymarket](https://github.com/Xhazerie/polymarket-detecting-wash-trading): a team project that analyses on-chain trades as a network.
 - [Investment research](https://github.com/GITWINGITWIN-png/investment-research): a backtesting harness that guards against overfitting, and a weekly LLM plan that code checks against rules before paper trading.
 
