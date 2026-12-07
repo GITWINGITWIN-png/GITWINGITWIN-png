@@ -14,7 +14,7 @@ I'm looking for an internship from 1 April to 28 May 2027. Portfolio: [portfolio
 ## Data
 
 - [ElderCare data warehouse](https://github.com/GITWINGITWIN-png/ElderCare-DW): a team of 3 built the ETL, the warehouse and the dashboards on US healthcare open data.
-- [Wash-trading detection on Polymarket](https://github.com/Xhazerie/polymarket-detecting-wash-trading): a team project that analyses on-chain trades as a network.
+- [Wash-trading detection on Polymarket](https://github.com/Xhazerie/polymarket-detecting-wash-trading): a team of 3 analysed on-chain prediction-market trades as a network. I wrote the scoring code for our premise test (61.8% of peak-week volume flagged vs 0.35% off-peak) and ran the exploratory analysis on 2.8M trades.
 - [Investment research](https://github.com/GITWINGITWIN-png/investment-research): a backtesting harness that guards against overfitting, and a weekly LLM plan that code checks against rules before paper trading.
 
 ## Signal processing and systems
