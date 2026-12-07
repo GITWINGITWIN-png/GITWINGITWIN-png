@@ -2,7 +2,7 @@
 
 Third-year computer engineering student and teaching assistant at Kasetsart University in Bangkok. I build backend, data and ML projects and test them on real data.
 
-I'm looking for an internship from 1 April to 28 May 2027.
+I'm looking for an internship from 1 April to 28 May 2027. Portfolio: [portfolio-kawinphop.kawinphop-jun.workers.dev](https://portfolio-kawinphop.kawinphop-jun.workers.dev/)
 
 ## Software and AI
 
